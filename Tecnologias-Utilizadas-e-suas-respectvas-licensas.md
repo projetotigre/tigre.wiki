@@ -1,5 +1,3 @@
-#Tecnologias utilizadas e respectivas licenças:
-
 ## Front End
 
 PhoneGap - Licenca 
