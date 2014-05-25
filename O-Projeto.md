@@ -4,7 +4,7 @@
 * [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia---topo)
 * [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end---topo) 
 * [Tecnologia > Back End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#back-end---topo) 
-* [Tecnologia > Design](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#design---topo) 
+* [Tecnologia > Design](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#design----topo) 
 * [Funcionalidades do projeto](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#funcionalidades-do-projeto---topo)
 * [Funcionalidades do projeto > Modos de Visualização](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#modos-de-visualizacao---topo)
 * [Evolução das ferramentas](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#evolucao-das-ferramentas---topo)
