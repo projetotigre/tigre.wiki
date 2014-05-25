@@ -1,6 +1,18 @@
-##Apresentação##
+##Índice
+* [O tigre](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre)
+* [Problema](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#problema)
+* [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia)
+* [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end) 
+* [Tecnologia > Back End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#back-end) 
+* [Funcionalidades do projeto]
+* [Funcionalidades do projeto > Modos de Visualização]
+* [Evolução das ferramentas]
+* [Evolução das ferramentas > Futuras Funcionalidades]
+* [Pitch do Projeto no Hackthon das OSCs]
 
-**(TIGRE) Transparência de
+###O TIGRE###
+TIGRE é o acrônimo de
+** Transparência de
 Investimentos
 Gerados por
 Rastreamento
@@ -10,19 +22,19 @@ Ideológica
 Técnica
 Evolução
 
-##Problema##
+###Problema###
 Falta de uma ferramenta intuitiva para exibir como os repasses são feitos a cada uma das esferas: Estados, Municípios e OSCs.
 
 Com base nesse questionamento, será apresentado, através de um mapa, a distribuição de recursos governamentais às ONGs, Municípios e Estados.
 
-## Tecnologia 
-### Front End
+### Tecnologia 
+#### Front End
 
 1. HTML 5
 1. CSS3
 1. Javascript/jQuery
 
-### Back End
+#### Back End
 
 1. JSON
 1. XML
@@ -30,20 +42,20 @@ Com base nesse questionamento, será apresentado, através de um mapa, a distrib
 1. Apache Server
 1. Debian GNU/Linux
 
-##Funcionalidades do projeto
+###Funcionalidades do projeto
 
-###Modos de Visualização###
+####Modos de Visualização###
 1. **Repasse Nacional**: Exibição dos recursos totais repassados pelo Governo Federal aos Estados, Municípios e OSCs.
 1. **Repasse por região**: Exibição dos recursos totais repassados pelo Governo Federal por região aos estados, municípios e OSCs?.
 1. **Repasse por estado**: Exibição dos recursos totais repassados pelo Governo Federal aos municípios e às OSCs?.
 1. **Repasse por município**: Exibição dos recursos totais repassados pelo Governo Federal às OSCs por área de atuação. Nessa visualizaçao será possível verificar o endereço sede das OSCs. 
 
-##Evolução da ferramenta
+###Evolução da ferramenta
 O sistema está sendo construído para suportar a inclusão de multi-camadas (layers) futuras, permitindo sua evolução e escalabilidade. 
 
 Também será disponibilizada uma API para que outros desenvolvedores possam usar em seus projetos.
 
-###Futuras funcionalidades
+####Futuras funcionalidades
 
 1. Opção de assinar o serviço por email, sms para receber atualizações
 1. Compartilhamento dos dados visualizados em redes sociais
@@ -53,5 +65,5 @@ Também será disponibilizada uma API para que outros desenvolvedores possam usa
 1. Opcao de avaliar uma OSC
 1. Detectar fraudes a partir de Rede Neural. Exemplo: prefeitura gastando com shows R$1.000.000 montar blocos em redes.
 
-## Pitch do Projeto no Hackthon das OSCs ##
+### Pitch do Projeto no Hackthon das OSCs ###
 Assista ao [Pitch do Projeto no Youtube](https://www.youtube.com/watch?v=-xcukrIYel0)
