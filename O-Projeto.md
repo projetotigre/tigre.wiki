@@ -10,7 +10,7 @@
 * [Evolução das ferramentas > Futuras Funcionalidades](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#futuras-funcionalidades---topo)
 * [Pitch do Projeto no Hackthon das OSCs](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#pitch-do-projeto-no-hackathon-das-oscs---topo)
 
-###O TIGRE - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#indice)
+###TIGRE - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#indice)
 TIGRE é o acrônimo de
 **Transparência de
 Investimentos
