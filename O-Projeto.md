@@ -19,7 +19,7 @@ Rastreamento
 Eletrônico**
 
 ###Problema - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
-Falta de uma ferramenta intuitiva para exibir como os repasses são feitos a cada uma das esferas: Estados, Municípios e OSCs.
+Falta de uma ferramenta intuitiva para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSCs.
 
 Com base nesse questionamento, será apresentado, através de um mapa, a distribuição de recursos governamentais às ONGs, Municípios e Estados.
 
