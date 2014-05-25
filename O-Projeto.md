@@ -1,5 +1,5 @@
 ##Índice
-* [O tigre](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre---topo)
+* [O TIGRE](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre---topo)
 * [Problema](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#problema---topo)
 * [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia---topo)
 * [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end---topo) 
