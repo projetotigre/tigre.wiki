@@ -1,7 +1,7 @@
 ##Índice
 * [O TIGRE](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre---topo)
 * [Justificativa](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#justificativa---topo)
-* [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia---topo)
+* [Tecnologia Utilizada](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia-utilizada---topo)
 * [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end---topo) 
 * [Tecnologia > Back End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#back-end---topo) 
 * [Tecnologia > Design](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#design----topo) 
@@ -23,7 +23,7 @@ Eletrônico**
 ###Justificativa - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 Ausência de  ferramentas intuitivas para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSCs.
 
-### Tecnologia - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
+### Tecnologia Utilizada- [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 #### Front End - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 1. HTML 5;
 1. CSS3;
