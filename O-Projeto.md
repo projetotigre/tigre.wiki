@@ -15,15 +15,30 @@ Falta de uma ferramenta intuitiva para exibir como os repasses são feitos a cad
 
 Com base nesse questionamento, será apresentado, através de um mapa, a distribuição de recursos governamentais às ONGs, Municípios e Estados.
 
-### Acessibilidade ###
-O Software está sendo desenvolvido com recursos de acessibilidade que facilitará a leitura e visualização dos dados por pelos mais diversos públicos. 
+## Tecnologia 
+### Front End
+
+1. HTML 5
+1. CSS3
+1. Javascript/jQuery
+
+### Back End
+
+1. JSON
+1. XML
+1. PHP 5.4
+1. Apache Server
+1. Debian GNU/Linux
 
 ##Funcionalidades do projeto
+
 ###Modos de Visualização###
 1. **Repasse Nacional**: Exibição dos recursos totais repassados pelo Governo Federal aos Estados, Municípios e OSCs.
 1. **Repasse por região**: Exibição dos recursos totais repassados pelo Governo Federal por região aos estados, municípios e OSCs?.
 1. **Repasse por estado**: Exibição dos recursos totais repassados pelo Governo Federal aos municípios e às OSCs?.
 1. **Repasse por município**: Exibição dos recursos totais repassados pelo Governo Federal às OSCs por área de atuação. Nessa visualizaçao será possível verificar o endereço sede das OSCs. 
+
+
 
 ## Pitch do Projeto no Hackthon das OSCs ##
 Assista ao [Pitch do Projeto no Youtube](https://www.youtube.com/watch?v=-xcukrIYel0)
