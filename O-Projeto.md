@@ -59,7 +59,7 @@ Também será disponibilizada uma API para que outros desenvolvedores possam usa
 1. Georreferenciamento correto dos endereços
 1. Opção de denunciar uma OSC
 1. Opcao de avaliar uma OSC
-1. Detectar fraudes a partir de Rede Neural. Exemplo: prefeitura gastando com shows R$1.000.000 montar blocos em redes.
+1. Detectar fraudes a partir de Rede Neural. Exemplo: Uma determinada OSC gastando com shows, quando que os recursos deveriam ser direcionados para educação.
 
 ### Pitch do Projeto no Hackthon das OSCs - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 Assista ao [Pitch do Projeto no Youtube](https://www.youtube.com/watch?v=-xcukrIYel0)
