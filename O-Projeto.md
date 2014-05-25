@@ -1,6 +1,6 @@
 ##Índice
 * [O TIGRE](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre---topo)
-* [Problema](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#justificativa---topo)
+* [Justificativa](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#justificativa---topo)
 * [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia---topo)
 * [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end---topo) 
 * [Tecnologia > Back End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#back-end---topo) 
