@@ -10,9 +10,10 @@ Ideológica
 Técnica
 Evolução
 
-##Problema##C
+##Problema##
+Falta de uma ferramenta intuitiva para exibir como os repasses são feitos a cada uma das esferas: Estados, Municípios e OSCs.
 
-Com base nesse questionamento, será apresentado, através de um mapa, a distribuição de recursos governamentais às ONGs, Municípios e Estados. E por meio de filtros como Investimentos por Área de Atuação, o usuário pode visualizar de forma clara e objetivo para quais áreas de atuação das OSCs os recursos estão sendo direcionados.
+Com base nesse questionamento, será apresentado, através de um mapa, a distribuição de recursos governamentais às ONGs, Municípios e Estados.
 
 ### Acessibilidade ###
 O Software está sendo desenvolvido com recursos de acessibilidade que facilitará a leitura e visualização dos dados por pelos mais diversos públicos. 
