@@ -1,6 +1,6 @@
 ##Índice
 * [O TIGRE](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre---topo)
-* [Problema](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#problema---topo)
+* [Problema](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#justificativa---topo)
 * [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia---topo)
 * [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end---topo) 
 * [Tecnologia > Back End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#back-end---topo) 
@@ -20,7 +20,7 @@ Gerados por
 Rastreamento
 Eletrônico**
 
-###Problema - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
+###Justificativa - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 Ausência de  ferramentas intuitivas para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSCs.
 
 ### Tecnologia - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
