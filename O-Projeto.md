@@ -57,7 +57,7 @@ Ausência de  ferramentas intuitivas para exibir como os repasses de recursos fe
 ###Evolução da ferramenta - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 O sistema está sendo construído para suportar a inclusão de multi-camadas (layers) futuras, permitindo sua evolução e escalabilidade. 
 
-Também será disponibilizada uma API para que outros desenvolvedores possam usar em seus projetos.
+Será disponibilizada uma API para que outros desenvolvedores possam usar em seus projetos.
 
 ####Futuras funcionalidades - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
