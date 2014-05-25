@@ -18,10 +18,6 @@ Gerados por
 Rastreamento
 Eletrônico**
 
-Ideológica
-Técnica
-Evolução
-
 ###Problema - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 Falta de uma ferramenta intuitiva para exibir como os repasses são feitos a cada uma das esferas: Estados, Municípios e OSCs.
 
