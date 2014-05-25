@@ -74,4 +74,4 @@ Será disponibilizada uma API para que outros desenvolvedores possam usar em seu
 Assista ao [Pitch do Projeto no Youtube](https://www.youtube.com/watch?v=-xcukrIYel0)
 
 ###Como executar o projeto - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
-Aprenda aqui como executar o projeto](https://github.com/hackatondasosc/tigre#tigre---transpar%C3%AAncia-dos-investimentos-governamentais-rastreados-eletronicamente)
+[Aprenda aqui como executar o projeto](https://github.com/hackatondasosc/tigre#tigre---transpar%C3%AAncia-dos-investimentos-governamentais-rastreados-eletronicamente)
