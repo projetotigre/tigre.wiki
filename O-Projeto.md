@@ -4,6 +4,7 @@
 * [Tecnologia](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#tecnologia---topo)
 * [Tecnologia > Front End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#front-end---topo) 
 * [Tecnologia > Back End](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#back-end---topo) 
+* [Tecnologia > Design](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#design---topo) 
 * [Funcionalidades do projeto](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#funcionalidades-do-projeto---topo)
 * [Funcionalidades do projeto > Modos de Visualização](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#modos-de-visualizacao---topo)
 * [Evolução das ferramentas](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#evolucao-das-ferramentas---topo)
@@ -20,24 +21,30 @@ Rastreamento
 Eletrônico**
 
 ###Problema - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
-Falta de uma ferramenta intuitiva para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSCs.
-
-Com base nesse questionamento, será apresentado, através de um mapa, a distribuição de recursos governamentais às ONGs, Municípios e Estados.
+Ausência de  ferramentas intuitivas para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSCs.
 
 ### Tecnologia - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 #### Front End - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
+1. HTML 5;
+1. CSS3;
+1. Java script / jQuery;
+1. JSON;
+1. Google Maps API;
+1. PhoneGap.
 
-1. HTML 5
-1. CSS3
-1. Javascript/jQuery
 
 #### Back End - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
-1. JSON
-1. XML
-1. PHP 5.4
-1. Apache Server
-1. Debian GNU/Linux
+1. PHP / MySQL;
+1. Laravel Framework PHP;
+1. Apache Server;
+1. Debian GNU/Linux;
+1. Vagrant / Virtual Box.
+
+####Design  - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
+
+1. Inkscape;
+1. Gimp.
 
 ###Funcionalidades do projeto - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
