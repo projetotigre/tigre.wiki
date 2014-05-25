@@ -1,3 +1,5 @@
+![TIGRE (Transparência de Invstimentos Governamentais Rastreados Eletronicamente)](https://trello-attachments.s3.amazonaws.com/537fdfa71e129f74f83c1591/537fe1e00b03377bc87f5bad/417x161/e53a06391c1b1f3b227f8442d9410237/logo.png)
+
 ##Índice
 * [O TIGRE](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#o-tigre---topo)
 * [Justificativa](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#justificativa---topo)
