@@ -12,7 +12,7 @@
 
 ###O TIGRE - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#indice)
 TIGRE é o acrônimo de
-** Transparência de
+**Transparência de
 Investimentos
 Gerados por
 Rastreamento
