@@ -1,0 +1,3 @@
+* [Como executar o projeto](https://github.com/hackatondasosc/tigre#tigre---transpar%C3%AAncia-dos-investimentos-governamentais-rastreados-eletronicamente)
+* [Pitch (apresentação em vídeo) do projeto no Hackathon](https://www.youtube.com/watch?v=-xcukrIYel0)
+* [Pitch (apresentação em slide) do projeto no Hackathon](https://docs.google.com/presentation/d/11MVybek6sJUxSVa-vScuwPRmuokhI8vtjIKLh-wrDL4/present#slide=id.p)
