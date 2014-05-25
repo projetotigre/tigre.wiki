@@ -9,6 +9,7 @@
 * [Evolução das ferramentas](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#evolucao-das-ferramentas---topo)
 * [Evolução das ferramentas > Futuras Funcionalidades](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#futuras-funcionalidades---topo)
 * [Pitch do Projeto no Hackthon das OSCs](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#pitch-do-projeto-no-hackathon-das-oscs---topo)
+* [Como executar o projeto](https://github.com/hackatondasosc/tigre#tigre---transpar%C3%AAncia-dos-investimentos-governamentais-rastreados-eletronicamente)
 
 ###TIGRE - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#indice)
 TIGRE é o acrônimo de
@@ -63,3 +64,6 @@ Também será disponibilizada uma API para que outros desenvolvedores possam usa
 
 ### Pitch do Projeto no Hackthon das OSCs - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 Assista ao [Pitch do Projeto no Youtube](https://www.youtube.com/watch?v=-xcukrIYel0)
+
+###Como executar o projeto - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
+Aprenda aqui como executar o projeto](https://github.com/hackatondasosc/tigre#tigre---transpar%C3%AAncia-dos-investimentos-governamentais-rastreados-eletronicamente)
