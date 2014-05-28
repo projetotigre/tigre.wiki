@@ -114,7 +114,7 @@ A licença do projeto Apache Cordova é permissiva (Apache 2.0), indo de encontr
 
 A inclusão da biblioteca jqplot é Dual entre MIT e GPL2, sendo-nos permitido a escolha de uma delas, no caso MIT.
 
-A api do 
+
 ###Usabilidade/Acessibilidade
 
 A visualização de dados por meio de gráficos e de rotinas de visualização simultânea em tabelas, permite que a acessibilidade esteja garantida aos portadores de deficiência visual. 
