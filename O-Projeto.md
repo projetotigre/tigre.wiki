@@ -22,15 +22,15 @@ Gerados por
 Rastreamento
 Eletrônico**
 
-A plataforma TIGRE foi concebida não apenas como um aplicativo, mas um framework para o desenvoilvimento de filtros para a apresentação de dados padronizados.Isso se faz por meio da consulta padronizada de bases de dados públicas e a partir de uma camada de filtros disponibiliza consultas na forma de uma api de consolidação.
-Essa api pode ser utilizada para a criação de aplicativos com frontends nativos de plataformas desktop, websites ou aplicativos mobile.
+A plataforma TIGRE foi concebida não apenas como um aplicativo, mas um framework para o desenvolvimento de filtros para a apresentação de dados padronizados.Isso se faz por meio da consulta padronizada de bases de dados públicas e a partir de uma camada de filtros disponibiliza consultas na forma de uma API(Aplication Program Interface) de consolidação.
+Essa API pode ser utilizada para a criação de aplicativos com frontends nativos de plataformas desktop, websites ou aplicativos mobile.
 Seguindo as boas práticas de desenvolvimento multi-camada, foi utilizada um modelo de arquitetura de software que separa a interação do usuário da representação da informação.
 
 ###Motivação - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
 #### Funcional - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
-Ausência de  ferramentas intuitivas para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSCs.
+Ausência de  ferramentas intuitivas para exibir como os repasses de recursos federais são feitos aos governos estaduais, municipais e às OSC´s.
 
 #### Técnica - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
@@ -39,14 +39,14 @@ Essa abordagem, associada à exposição de possíveis inconsistências na inter
 No que tange ao cidadão a forma de apresentação dos dados feita de forma gráfica e georreferenciada, tornando intuitivo o processo de assimilação.
 A interface propositalmente simples e em tela única, tornando-a objetiva.
 Representantes das Organizações da Sociedade Civil ou Gestores Públicos podem perceber e corrigir da forma mais correta seus dados na fonte dos dados indicada como inconsistente nas regras definidas previamente.   
-A interface de apresentação dos dados pode ser feita de diversas formas, e a api de consultas é exposta na forma de uma api padronizada e extensível, permitindo a interoperabilidade com outros sistemas e a criação de novas formas de visualização como por exemplo aplicativos mobile.
+A interface de apresentação dos dados pode ser feita de diversas formas, e a API de consultas é exposta na forma de uma API padronizada e extensível, permitindo a interoperabilidade com outros sistemas e a criação de novas formas de visualização como por exemplo aplicativos mobile.
 A interface de visualização dos dados é independente inclusive do código do lado do servidor, utilizando apenas as tecnologias HTML5, CSS3 e javascript.
-Isso é uma prática recomendada, de forma que toda aplicação desenvolvida pode ser portada para todas as plataformas mobile suportadas pelo projeto Apache Cordova, como IOS, Android, Windows Phone e Blackberry, sendo assim possível acessar suas apis nativas, com muito pouco código adicional e assim oferecendo acesso ao hardware subjacente, como o acelerômetro, câmera, GPS e outras funcionalidades desses dispositivos como notificação (alerta, som, vibração).
+Isso é uma prática recomendada, de forma que toda aplicação desenvolvida pode ser portada para todas as plataformas mobile suportadas pelo projeto Apache Cordova, como IOS, Android, Windows Phone e Blackberry, sendo assim possível acessar suas API´s nativas, com muito pouco código adicional e assim oferecendo acesso ao hardware subjacente, como o acelerômetro, câmera, GPS e outras funcionalidades desses dispositivos como notificação (alerta, som, vibração).
 
 ### Tecnologia Utilizada- [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
-A plataforma TIGRE foi concebida não apenas como um aplicativo, mas um framework para o desenvolvimento de filtros para a apresentação de dados padronizados.Isso se faz por meio da consulta padronizada de bases de dados públicas e a partir de uma camada de filtros disponibiliza consultas na forma de uma api de consolidação.
-Essa api pode ser utilizada para a criação de aplicativos com "frontends" nativos de plataformas desktop, websites ou aplicativos mobile.
+A plataforma TIGRE foi concebida não apenas como um aplicativo, mas um framework para o desenvolvimento de filtros para a apresentação de dados padronizados.Isso se faz por meio da consulta padronizada de bases de dados públicas e a partir de uma camada de filtros disponibiliza consultas na forma de uma API de consolidação.
+Essa API pode ser utilizada para a criação de aplicativos com "frontends" nativos de plataformas desktop, websites ou aplicativos mobile.
 Seguindo as boas práticas de desenvolvimento multi-camada, foi utilizada um modelo de arquitetura de software que separa a interação do usuário da representação da informação.
 Os dados da aplicação, regras de negócios, lógica e funções são tratados como um Modelo.
 Qualquer saída de representação dos dados, como uma tabela ou um diagrama é uma Visão.
@@ -135,7 +135,7 @@ Será disponibilizada uma API para que outros desenvolvedores possam usar em seu
 1. Opção de avaliar uma OSC;
 1. Detectar fraudes a partir de Rede Neural. Exemplo: Uma determinada OSC gastando com shows, quando os recursos deveriam ser direcionados para educação.
 
-### Pitch do Projeto no Hackthon das OSCs - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
+### Pitch do Projeto no Hackthon das OSC´s - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 Assista ao [Pitch do Projeto no Youtube](https://www.youtube.com/watch?v=-xcukrIYel0)
 
 ###Como executar o projeto - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
