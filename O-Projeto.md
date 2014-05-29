@@ -118,7 +118,7 @@ A inclusão da biblioteca jqplot é Dual entre MIT e GPL2, sendo-nos permitido a
 
 ###Usabilidade/Acessibilidade
 
-A visualização de dados por meio de gráficos e de rotinas de visualização simultânea em tabelas, permite que a acessibilidade esteja garantida aos portadores de deficiência visual. 
+A visualização de dados por meio de gráficos e de rotinas de visualização simultânea em tabelas, permite que a acessibilidade esteja garantida a todos os públicos. 
 
 ###Evolução da ferramenta - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 O sistema está sendo construído para suportar a inclusão de multi-camadas (layers) futuras, permitindo sua evolução e escalabilidade. 
