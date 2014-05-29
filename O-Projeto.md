@@ -92,7 +92,8 @@ Possibilidade de reutilização de código na criação de Webservices.
 1. Laravel Framework PHP;
 1. Apache Server;
 1. Debian GNU/Linux;
-1. Vagrant / Virtual Box.
+1. Vagrant / Virtual Box;
+1. LibFann. 
 
 ####Design  - [Topo](https://github.com/hackatondasosc/tigre/wiki/O-Projeto#Índice)
 
