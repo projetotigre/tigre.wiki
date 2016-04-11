@@ -111,7 +111,7 @@ Possibilidade de reutilização de código na criação de Webservices.
 ###Licença
 Salvo restrições em contrário, todo o código fonte desse projeto é disponibilizado sob a licença MIT.
 
-A licença do projeto Apache Cordova é permissiva (Apache 2.0), indo de encontro com as pretensões desse projeto de ser referência nos processos de implementação e boas práticas, independente das esferas em que venha a ser utilizado, inclusive por aplicações e banco de dados que pela sua natureza não são abertos ou públicos.
+A licença do projeto Apache Cordova é permissiva (Apache 2.0), indo ao encontro das pretensões deste projeto ser referência nos processos de implementação e boas práticas, independente das esferas em que venha a ser utilizado, inclusive por aplicações e banco de dados que pela sua natureza não são abertos ou públicos.
 
 A inclusão da biblioteca jqplot é Dual entre MIT e GPL2, sendo-nos permitido a escolha de uma delas, no caso MIT.
 
